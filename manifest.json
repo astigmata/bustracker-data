@@ -1,27 +1,27 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T15:21:07Z",
-  "schedulesGeneratedAt": "2026-12-16T15:20:58",
+  "generatedAt": "2026-12-17T10:56:08Z",
+  "schedulesGeneratedAt": "2026-12-17T10:55:57",
   "coveredUntil": "2027-04-04",
-  "contentHash": "a114cf1de3afae88852cff2c4c0c59d56e55aa8122e7c7fdc00f16dc0b691a3d",
+  "contentHash": "5a2f80c0b8a18441b267e09148b294557247f08dd46c4bbb372a8c9c71014264",
   "files": {
     "tam_schedules.json": {
       "path": "tam_schedules.json.gz",
-      "sha256": "b3d680e52d8091bf0a6af845de9df04976b039b5cc77f333a06d490643ba90ef",
-      "size": 4160347,
-      "gzSize": 273423
+      "sha256": "973eef77cd778060daa63981eedffc66641a1ee9dd8b8ae2c50956da16137839",
+      "size": 4254299,
+      "gzSize": 276856
     },
     "line_traces.json": {
       "path": "line_traces.json.gz",
-      "sha256": "cd061065f2440149097d2523c4941d5759a91a397d1afd97785c88e1da8686c2",
+      "sha256": "4aa413e4124bd92530637fc037abc4b47736aaf27ca2a8725fff719c9bc94e0e",
       "size": 32415,
       "gzSize": 6835
     },
     "trains.json": {
       "path": "trains.json.gz",
-      "sha256": "9bd0c98b46488cfb4bd14b7862af04abcb6e7e51612146c74871b38622ac8b8a",
-      "size": 286936,
-      "gzSize": 18400
+      "sha256": "167319ca49afebd8c213694611a5e6cb1507ad5eb1fb0b5f02be56886a449967",
+      "size": 285972,
+      "gzSize": 18379
     },
     "pois.json": {
       "path": "pois.json.gz",
